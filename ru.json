@@ -1,0 +1,113 @@
+{
+ "name": "Russian",
+ "voice": "ru-RU",
+ "sounds": [
+  [
+   "ж",
+   "like “s” in “pleasure”",
+   "жук"
+  ],
+  [
+   "ш",
+   "a hard “sh”",
+   "шар"
+  ],
+  [
+   "щ",
+   "a long, soft “sh”",
+   "щи"
+  ],
+  [
+   "ц",
+   "like “ts”",
+   "царь"
+  ],
+  [
+   "х",
+   "like “ch” in Scottish “loch”",
+   "хлеб"
+  ],
+  [
+   "ы",
+   "“ee” with the tongue pulled back",
+   "мы"
+  ],
+  [
+   "о",
+   "“o” if stressed, otherwise nearer “a”",
+   "окно"
+  ],
+  [
+   "р",
+   "a rolled “r”",
+   "рука"
+  ],
+  [
+   "ь",
+   "softens the consonant before it",
+   "мать"
+  ],
+  [
+   "ъ",
+   "keeps the consonant and vowel apart",
+   "объект"
+  ],
+  [
+   "ё",
+   "“yo”, always stressed",
+   "ёж"
+  ],
+  [
+   "ю",
+   "like “you”",
+   "юг"
+  ],
+  [
+   "я",
+   "“ya” when stressed",
+   "яблоко"
+  ],
+  [
+   "й",
+   "like “y” in “boy”",
+   "мой"
+  ]
+ ],
+ "rules": [
+  {
+   "t": "No “is” in the present tense",
+   "x": "Это книга.",
+   "e": "This is a book."
+  },
+  {
+   "t": "There are no articles",
+   "x": "Дом большой.",
+   "e": "The house is big."
+  },
+  {
+   "t": "Endings often show gender: consonant masculine, а/я feminine, о/е neuter",
+   "x": "стол, книга, окно",
+   "e": "table, book, window"
+  },
+  {
+   "t": "Feminine а becomes у in the accusative",
+   "x": "Я читаю книгу.",
+   "e": "I am reading a book."
+  },
+  {
+   "t": "“Have” is often said as “at me there is”",
+   "x": "У меня есть брат.",
+   "e": "I have a brother."
+  },
+  {
+   "t": "Put “не” before the word you negate",
+   "x": "Я не знаю.",
+   "e": "I don’t know."
+  },
+  {
+   "t": "The past tense agrees with gender",
+   "x": "Он читал. Она читала.",
+   "e": "He read. She read."
+  }
+ ]
+}

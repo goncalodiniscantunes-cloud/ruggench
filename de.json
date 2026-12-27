@@ -1,0 +1,108 @@
+{
+ "name": "German",
+ "voice": "de-DE",
+ "sounds": [
+  [
+   "ä",
+   "like “e” in “bed”",
+   "Äpfel"
+  ],
+  [
+   "ö",
+   "say “ay” with rounded lips",
+   "schön"
+  ],
+  [
+   "ü",
+   "say “ee” with rounded lips",
+   "über"
+  ],
+  [
+   "ß",
+   "a sharp “s”",
+   "Straße"
+  ],
+  [
+   "ch",
+   "soft after i and e",
+   "ich"
+  ],
+  [
+   "ch",
+   "rough after a, o, u",
+   "Buch"
+  ],
+  [
+   "ei",
+   "like “eye”",
+   "mein"
+  ],
+  [
+   "ie",
+   "like “ee”",
+   "Liebe"
+  ],
+  [
+   "w",
+   "like English “v”",
+   "Wasser"
+  ],
+  [
+   "z",
+   "like “ts”",
+   "Zeit"
+  ],
+  [
+   "eu",
+   "like “oy” in “boy”",
+   "neu"
+  ],
+  [
+   "sch",
+   "like “sh”",
+   "Schule"
+  ],
+  [
+   "st",
+   "“sht” at the start of a word",
+   "Stadt"
+  ]
+ ],
+ "rules": [
+  {
+   "t": "The verb comes second in a main clause",
+   "x": "Heute lerne ich Russisch.",
+   "e": "Today I am learning Russian."
+  },
+  {
+   "t": "Nouns start with a capital letter",
+   "x": "Der Hund schläft.",
+   "e": "The dog is sleeping."
+  },
+  {
+   "t": "After a modal verb, the infinitive goes to the end",
+   "x": "Ich will Deutsch lernen.",
+   "e": "I want to learn German."
+  },
+  {
+   "t": "In a subordinate clause, the verb goes last",
+   "x": "Ich lerne, weil ich Zeit habe.",
+   "e": "I study because I have time."
+  },
+  {
+   "t": "Masculine “der” becomes “den” in the accusative",
+   "x": "Ich sehe den Hund.",
+   "e": "I see the dog."
+  },
+  {
+   "t": "Use “kein” to negate a noun that would take “ein” or no article",
+   "x": "Ich habe kein Auto.",
+   "e": "I have no car."
+  },
+  {
+   "t": "Separable prefixes move to the end",
+   "x": "Ich stehe um sieben auf.",
+   "e": "I get up at seven."
+  }
+ ]
+}

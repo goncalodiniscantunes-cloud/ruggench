@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RUGGENCH</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#1c2230">
+<meta name="claude:search" content="A small phone app for studying German and Russian. Save vocabulary and grammar rules, review words as flashcards, and look up sounds and letters with audio. A vocabulary trainer and language notebook.">
+<style>
+:root{--bg:#f4f5f8;--card:#fff;--ink:#1c2230;--mute:#596073;--line:#d5d9e2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141822;--card:#1e2432;--ink:#eef0f6;--mute:#a9b0c2;--line:#394155;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#141822;--card:#1e2432;--ink:#eef0f6;--mute:#a9b0c2;--line:#394155;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:16px 16px 90px}h1{font:700 24px Georgia,serif;margin:0 0 14px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.big{font:700 24px Georgia,serif}.m{color:var(--mute);font-size:14px}
+input,select,textarea,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 12px}
+input,select,textarea{width:100%;margin:4px 0 8px}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.p{background:var(--ink);color:var(--bg)}summary{min-height:44px;cursor:pointer;font-weight:700}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;border:0;border-radius:0;padding:8px 2px;font-size:14px;min-height:56px}nav [aria-current]{font-weight:700;box-shadow:inset 0 3px var(--ink)}
+</style></head><body>
+<main id="m"></main><nav id="n"></nav>
+<script>
+const KEY='ruggench.v1',$=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* language packs, loaded from de.json and ru.json */
+const PACKS=['de','ru'],LANG={},SOUNDS={};let LIB=[];
+async function loadPacks(){const all=await Promise.all(PACKS.map(async id=>{const r=await fetch(id+'.json');if(!r.ok)throw 0;return[id,await r.json()]}));LIB=[];for(const[id,p]of all){LANG[id]=[p.name,p.voice];SOUNDS[id]=p.sounds;LIB.push(...p.rules.map(x=>({...x,l:id})))}}
+const allRules=()=>[...LIB,...db.rules];
+/* storage: the only code that touches the phone's memory */
+let db={v:1,words:[],rules:[]},locked=false,note='';
+const valid=d=>d&&d.v===1&&Array.isArray(d.words)&&Array.isArray(d.rules)&&[...d.words,...d.rules].every(i=>i&&LANG[i.l]);
+function load(){try{const s=localStorage.getItem(KEY);if(s){const d=JSON.parse(s);if(!valid(d))throw 0;db=d;clean()}}catch(e){locked=true;note='Saved data could not be read, so changes won’t be saved.'}}
+function clean(){db.rules=db.rules.filter(r=>!LIB.some(x=>x.t===r.t))}
+function save(){if(locked)return;try{localStorage.setItem(KEY,JSON.stringify(db));note=''}catch(e){note='This phone did not save the change. Copy a backup now.'}}
+let tab='Today',show=false,edit=-1,filter='',q='',armed='';
+const opts=v=>Object.keys(LANG).map(k=>`<option value="${k}" ${k===v?'selected':''}>${LANG[k][0]}</option>`).join('');
+const field=(id,label,v='')=>`<label>${label}<input id="${id}" value="${esc(v)}" autocomplete="off"></label>`;
+const btn=(a,t,c='')=>`<button class="${c}" data-a="${a}">${t}</button>`;
+const del=k=>btn('del:'+k,armed===k?'Tap again to delete':'Delete');
+function wordForm(){const w=db.words[edit]||{l:'de'};return `<details class="c" ${edit>=0?'open':''}><summary>${edit>=0?'Edit word':'Add a word'}</summary><label>Language<select id="l">${opts(w.l)}</select></label>${field('w','Word',w.w)}${field('g','Meaning',w.g)}${field('f','Gender, plural, stress or aspect',w.f)}${field('x','Example sentence',w.x)}${btn('word','Save word','p')}</details>`}
+function list(){const r=db.words.map((w,i)=>[w,i]).filter(([w])=>(!filter||w.l===filter)&&[w.w,w.g,w.f,w.x].join(' ').replaceAll('\u0301','').toLowerCase().includes(q.toLowerCase().replaceAll('\u0301','')));
+return r.map(([w,i])=>`<div class="c"><div class="big">${esc(w.w)}</div>${esc(w.g)}<div class="m">${LANG[w.l][0]} ${esc(w.f)}</div><div>${esc(w.x)}</div><div class="row">${btn('say:'+i,'Play')}${btn('edit:'+i,'Edit')}${del('words.'+i)}</div></div>`).join('')||`<p>${db.words.length?'No words match.':'No words yet. Add your first one above.'}</p>`}
+const view={
+Today(){const due=db.words.filter(w=>(w.due||0)<=Date.now()),w=due[0],d=Math.floor(Date.now()/864e5),rules=allRules(),r=rules[d%rules.length],l=d%2?'de':'ru',s=SOUNDS[l][(d>>1)%SOUNDS[l].length];
+return `<div class="c"><b>Review</b> <span class="m">${due.length} due</span>${w?`<div class="big">${esc(w.w)}</div>${show?`<p>${esc(w.g)}<br><span class="m">${esc(w.f)}</span><br>${esc(w.x)}</p><div class="row">${btn('know','I knew it','p')}${btn('miss','I missed it')}</div>`:`<div class="row">${btn('show','Show meaning','p')}</div>`}`:`<p>${db.words.length?'Nothing to review right now.':'Add words and they will appear here.'}</p>`}</div>${r?`<div class="c"><b>Rule of the day</b><p>${esc(r.t)}<br><span class="big">${esc(r.x)}</span><br>${esc(r.e)}</p><span class="m">${LANG[r.l][0]}</span></div>`:''}<div class="c"><b>Sound to practise</b><p><span class="big">${s[0]}</span> ${s[1]}, as in ${s[2]}</p>${btn(`hear:${l}:${(d>>1)%SOUNDS[l].length}`,'Play example')}</div>${wordForm()}`},
+Words(){return wordForm()+`<input id="q" aria-label="Search words" placeholder="Search words" value="${esc(q)}"><select id="fl" aria-label="Language filter"><option value="">All languages</option>${opts(filter)}</select><div id="list">${list()}</div>`},
+Rules(){return `<details class="c"><summary>Add a rule</summary><label>Language<select id="l">${opts('de')}</select></label>${field('t','Rule')}${field('x','Example sentence')}${btn('rule','Save rule','p')}</details>`+allRules().map((r,i)=>`<div class="c"><b>${esc(r.t)}</b><p>${esc(r.x)}<br><span class="m">${esc(r.e)}</span></p><div class="m">${LANG[r.l][0]}</div>${i<LIB.length?'':`<div class="row">${del('rules.'+(i-LIB.length))}</div>`}</div>`).join('')},
+Sounds(){return Object.keys(LANG).map(l=>`<div class="c"><b>${LANG[l][0]}</b>${SOUNDS[l].map((s,i)=>`<div class="row" style="align-items:center;flex-wrap:nowrap"><span class="big" style="width:44px">${s[0]}</span><span style="flex:1">${s[1]}<br><span class="m">${s[2]}</span></span><button data-a="hear:${l}:${i}" aria-label="Play ${s[2]}">Play</button></div>`).join('')}</div>`).join('')+`<details class="c"><summary>Backup and restore</summary><p class="m">Download a backup often. To restore, choose a backup file (or paste its text), then tap Restore. It replaces what is in the app.</p><div class="row">${btn('down','Download backup','p')}</div><label>Choose backup file<input type="file" id="file" accept=".json,application/json"></label><textarea id="b" rows="6" aria-label="Backup text">${esc(JSON.stringify(db))}</textarea>${btn('restore',armed==='restore'?'Tap again to replace everything':'Restore')}</details>`}};
+function draw(){$('m').innerHTML=`<h1>${tab==='Words'?'Vocabulary':tab==='Sounds'?'Sounds and scripts':tab}</h1>${note?`<p class="c" role="alert">${note}</p>`:''}`+view[tab]();
+$('n').innerHTML=Object.keys(view).map(t=>`<button data-t="${t}" ${t===tab?'aria-current="page"':''}>${t}</button>`).join('');
+if($('file'))$('file').onchange=async e=>{const f=e.target.files[0];if(f){$('b').value=await f.text();armed=''}};
+if($('q')){$('q').oninput=e=>{q=e.target.value;$('list').innerHTML=list()};$('fl').onchange=e=>{filter=e.target.value;$('list').innerHTML=list()}}}
+function say(text,l){if(!window.speechSynthesis){note='Audio isn’t available here.';draw();return}const u=new SpeechSynthesisUtterance(text.replaceAll('\u0301',''));u.lang=LANG[l][1];speechSynthesis.cancel();speechSynthesis.speak(u)}
+const val=id=>$(id).value.trim();
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.t){tab=b.dataset.t;edit=-1;show=false;armed='';draw();scrollTo(0,0);return}
+const [a,k,i]=(b.dataset.a||'').split(':');
+if(a==='down'){const u=URL.createObjectURL(new Blob([JSON.stringify(db)],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='ruggench-backup-'+new Date().toISOString().slice(0,10)+'.json';l.click();setTimeout(()=>URL.revokeObjectURL(u),1000);return}
+if(a==='say')return say(db.words[k].w,db.words[k].l);
+if(a==='hear')return say(SOUNDS[k][i][2],k);
+if(a==='word'){if(!val('w')||!val('g')){b.textContent='Fill in word and meaning';return}const n={...db.words[edit],l:val('l'),w:val('w'),g:val('g'),f:val('f'),x:val('x')};edit>=0?db.words[edit]=n:db.words.unshift(n);edit=-1;save()}
+if(a==='rule'){if(!val('t')){b.textContent='Write the rule first';return}db.rules.unshift({l:val('l'),t:val('t'),x:val('x')});save()}
+if(a==='edit'){edit=+k;tab='Words';scrollTo(0,0)}
+if(a==='show')show=true;
+if(a==='know'||a==='miss'){const w=db.words.find(w=>(w.due||0)<=Date.now());if(w){w.step=a==='know'?Math.min((w.step||0)+1,5):0;w.due=Date.now()+[600e3,864e5,3*864e5,7*864e5,14*864e5,30*864e5][w.step];save()}show=false}
+if(a==='del'){if(armed!==k){armed=k;draw();return}const [list_,n]=k.split('.');db[list_].splice(+n,1);armed='';edit=-1;save()}
+if(a==='restore'){const text=val('b');let d;try{d=JSON.parse(text)}catch(x){}if(!valid(d)){b.textContent='That is not a RUGGENCH backup';return}if(armed!=='restore'){armed='restore';b.textContent='Tap again to replace everything';return}db=d;clean();locked=false;armed='';save()}
+draw()});
+async function start(){try{await loadPacks()}catch(e){$('m').innerHTML='<p>The language packs could not load. Connect to the internet and reopen the app.</p>';return}load();draw();navigator.storage?.persist?.()}
+start();
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&LIB.length)loadPacks().then(()=>{if(tab==='Today')draw()}).catch(()=>{})});
+</script></body></html>
