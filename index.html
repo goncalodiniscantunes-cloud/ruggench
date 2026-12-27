@@ -23,8 +23,8 @@ nav button{flex:1;border:0;border-radius:0;padding:8px 2px;font-size:14px;min-he
 const KEY='ruggench.v1',$=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* language packs, loaded from de.json and ru.json */
-const PACKS=['de','ru','fr'],LANG={},SOUNDS={},PATH={};let LIB=[];
-async function loadPacks(){const all=await Promise.all(PACKS.map(async id=>{const r=await fetch(id+'.json');if(!r.ok)throw 0;return[id,await r.json()]}));LIB=[];for(const[id,p]of all){LANG[id]=[p.name,p.voice];SOUNDS[id]=p.sounds;PATH[id]=p.path||[];LIB.push(...p.rules.map(x=>({...x,l:id})))}}
+const PACKS=['de','ru','fr'],LANG={},SOUNDS={},PATH={};let LIB=[],UPDATED='';
+async function loadPacks(){const all=await Promise.all(PACKS.map(async id=>{const r=await fetch(id+'.json');if(!r.ok)throw 0;return[id,await r.json()]}));const les=await(await fetch('lessons.json')).json();UPDATED=les.updated;LIB=[];for(const[id,p]of all){LANG[id]=[p.name,p.voice];SOUNDS[id]=p.sounds;PATH[id]=les[id]||[];LIB.push(...p.rules.map(x=>({...x,l:id})))}}
 const allRules=()=>[...LIB,...db.rules];
 /* storage: the only code that touches the phone's memory */
 let db={v:1,words:[],rules:[]},locked=false,note='';
@@ -43,21 +43,33 @@ return r.map(([w,i])=>`<div class="c"><div class="big">${esc(w.w)}</div>${esc(w.
 const dueWords=()=>db.words.filter(w=>(!tl||w.l===tl)&&(w.due||0)<=Date.now());
 const has=t=>db.words.some(w=>w.l===lib&&w.w===t);
 function add(v){if(!has(v[0]))db.words.push({l:lib,w:v[0],g:v[1],f:v[2]||'',x:''})}
+const level=()=>Math.min(6,Math.max(1,+db.level||1));
+const DAY=()=>new Date().toLocaleDateString('sv');
+function next(l){for(let n=level()-1;n<PATH[l].length;n++){const g=PATH[l][n],left=[...g.words,...g.sentences].filter(v=>!db.words.some(w=>w.l===l&&w.w===v[0]));if(left.length)return{n,g,items:left.slice(0,3)}}}
+function newCard(l){const x=next(l),name=LANG[l][0];if(!x)return `<div class="c"><b>New in ${name}</b><p>You have added everything from your level up.</p></div>`;
+if((db.seen||{})[l]===DAY())return `<div class="c"><b>New in ${name}</b><p class="m">Today’s new items are in your review. More tomorrow.</p></div>`;
+if(db.words.filter(w=>w.l===l&&(w.due||0)<=Date.now()).length>9)return `<div class="c"><b>New in ${name}</b><p class="m">Review your waiting words first.</p></div>`;
+return `<div class="c"><b>New in ${name}</b> <span class="m">Level ${x.n+1}: ${x.g.title}</span>${x.items.map((v,m)=>`<p><b>${v[0]}</b><br>${v[1]}<br><button data-a="np:${l}:${m}">Play</button></p>`).join('')}<button class="p" data-a="learn:${l}">Add to my review</button></div>`}
 const view={
+Info(){const sum=a=>a.reduce((t,n)=>t+n,0),row=(a,b)=>`<div class="row" style="justify-content:space-between"><span>${a}</span><b>${b}</b></div>`;
+return `<div class="c"><label><b>Difficulty</b><select id="lv">${[1,2,3,4,5,6].map(n=>`<option value="${n}" ${n===level()?'selected':''}>Level ${n}</option>`).join('')}</select></label><span class="m">New items on Today start from this level.</span></div><div class="c"><b>Your data</b>${row('Saved words and sentences',db.words.length)}${row('Your own rules',db.rules.length)}${row('Library last updated',esc(UPDATED))}</div>`+PACKS.map(l=>`<div class="c"><b>${LANG[l][0]}</b>${row('Levels',PATH[l].length)}${row('Library words',sum(PATH[l].map(g=>g.words.length)))}${row('Ready-made sentences',sum(PATH[l].map(g=>g.sentences.length)))}${row('Sounds',SOUNDS[l].length)}<details><summary>Rules (${LIB.filter(r=>r.l===l).length})</summary>${LIB.filter(r=>r.l===l).map(r=>`<p>${r.t}<br><span class="m">${r.x} (${r.e})</span></p>`).join('')}</details></div>`).join('')+`<div class="c"><b>How it works</b><p>Review: “Not yet” brings a word back in 10 minutes. Each “I knew it” waits longer: 1, 3, 7, 14, then 30 days.</p><p>New items: up to 3 a day per language, in library order. They pause when 10 or more are waiting.</p><p>Words stay on this phone. The library comes from GitHub.</p></div>`},
+
 Today(){const due=dueWords(),w=due[0],d=Math.floor(Date.now()/864e5),l=tl||PACKS[d%PACKS.length],rules=allRules().filter(r=>r.l===l),r=rules[Math.floor(d/(tl?1:PACKS.length))%rules.length],n=Math.floor(d/(tl?1:PACKS.length))%SOUNDS[l].length,x=SOUNDS[l][n];
 return `<div class="row" style="margin:0 0 12px">${[['','All'],...PACKS.map(k=>[k,LANG[k][0]])].map(([k,t])=>`<button data-a="tl:${k}" aria-pressed="${tl===k}" class="${tl===k?'p':''}">${t}</button>`).join('')}</div>
+${newCard(l)}
 <div class="c"><b>1. Review your words</b> <span class="m">${due.length} waiting</span>${w?`<div class="big">${esc(w.w)}</div><div class="m">${LANG[w.l][0]}. Say the meaning, then check.</div>${show?`<p>${esc(w.g)}<br><span class="m">${esc(w.f)}</span><br>${esc(w.x)}</p><div class="row">${btn('know','I knew it','p')}${btn('miss','Not yet')}</div>`:`<div class="row">${btn('show','Show meaning','p')}${btn('say:'+db.words.indexOf(w),'Play')}</div>`}`:`<p>${db.words.length?'All done for now.':'You have no words yet.'}</p><button class="p" data-t="Library">Get words from the Library</button>`}</div>
-${r?`<div class="c"><b>2. Read one rule</b><p>${esc(r.t)}<br><span class="big">${esc(r.x)}</span><br>${esc(r.e)}</p><span class="m">${LANG[l][0]}</span></div>`:''}
+${r?`<div class="c"><b>2. Read one rule</b><p>${esc(r.t)}<br><span class="big">${esc(r.x)}</span><br>${esc(r.e)}</p><div class="row"><button data-a="read:${allRules().indexOf(r)}">Play sentence</button></div></div>`:''}
 <div class="c"><b>3. Say one sound</b><p><span class="big">${x[0]}</span> ${x[1]}, as in ${x[2]}</p>${btn(`hear:${l}:${n}`,'Play example')}</div>${wordForm()}`},
-Library(){const p=PATH[lib];return `<label>Language<select id="lib">${opts(lib)}</select></label><p class="m">Work through the steps in order. Add words to review them on Today.</p>`+p.map((g,n)=>{const done=g.words.filter(v=>has(v[0])).length;
+Library(){const p=PATH[lib];return `<label>Language<select id="lib">${opts(lib)}</select></label><p class="m">Work through the levels in order. Add words to review them on Today.</p>`+p.map((g,n)=>{const done=g.words.filter(v=>has(v[0])).length;
 const item=(v,kind,m)=>`<div style="border-top:1px solid var(--line);padding:10px 0"><b>${v[0]}</b><br>${v[1]}<div class="row">${btn(`ps:${n}:${kind}:${m}`,'Play')}${has(v[0])?'<span class="m">In your words</span>':btn(`pa:${n}:${kind}:${m}`,'Add to my words')}</div></div>`;
-return `<div class="c"><button style="width:100%;text-align:left" data-a="stage:${n}" aria-expanded="${st===n}"><b>Step ${n+1}: ${g.title}</b><br><span class="m">${done} of ${g.words.length} words added</span></button>${st===n?`<div class="row">${btn('all:'+n,'Add all words','p')}</div><h3>Words</h3>${g.words.map((v,m)=>item(v,'words',m)).join('')}<h3>Sentences</h3>${g.sentences.map((v,m)=>item(v,'sentences',m)).join('')}`:''}</div>`}).join('')},
+return `<div class="c"><button style="width:100%;text-align:left" data-a="stage:${n}" aria-expanded="${st===n}"><b>Level ${n+1}: ${g.title}</b><br><span class="m">${done} of ${g.words.length} words added</span></button>${st===n?`<div class="row">${btn('all:'+n,'Add all words','p')}</div><h3>Words</h3>${g.words.map((v,m)=>item(v,'words',m)).join('')}<h3>Sentences</h3>${g.sentences.map((v,m)=>item(v,'sentences',m)).join('')}`:''}</div>`}).join('')},
 Words(){return wordForm()+`<input id="q" aria-label="Search words" placeholder="Search words" value="${esc(q)}"><select id="fl" aria-label="Language filter"><option value="">All languages</option>${opts(filter)}</select><div id="list">${list()}</div>`},
 Rules(){return `<details class="c"><summary>Add a rule</summary><label>Language<select id="l">${opts('de')}</select></label>${field('t','Rule')}${field('x','Example sentence')}${btn('rule','Save rule','p')}</details>`+allRules().map((r,i)=>`<div class="c"><b>${esc(r.t)}</b><p>${esc(r.x)}<br><span class="m">${esc(r.e)}</span></p><div class="m">${LANG[r.l][0]}</div>${i<LIB.length?'':`<div class="row">${del('rules.'+(i-LIB.length))}</div>`}</div>`).join('')},
 Sounds(){return Object.keys(LANG).map(l=>`<div class="c"><b>${LANG[l][0]}</b>${SOUNDS[l].map((s,i)=>`<div class="row" style="align-items:center;flex-wrap:nowrap"><span class="big" style="width:44px">${s[0]}</span><span style="flex:1">${s[1]}<br><span class="m">${s[2]}</span></span><button data-a="hear:${l}:${i}" aria-label="Play ${s[2]}">Play</button></div>`).join('')}</div>`).join('')+`<details class="c"><summary>Backup and restore</summary><p class="m">Download a backup often. To restore, choose a backup file (or paste its text), then tap Restore. It replaces what is in the app.</p><div class="row">${btn('down','Download backup','p')}</div><label>Choose backup file<input type="file" id="file" accept=".json,application/json"></label><textarea id="b" rows="6" aria-label="Backup text">${esc(JSON.stringify(db))}</textarea>${btn('restore',armed==='restore'?'Tap again to replace everything':'Restore')}</details>`}};
-function draw(){$('m').innerHTML=`<h1>${tab==='Words'?'Vocabulary':tab==='Sounds'?'Sounds and scripts':tab}</h1>${note?`<p class="c" role="alert">${note}</p>`:''}`+view[tab]();
-$('n').innerHTML=Object.keys(view).map(t=>`<button data-t="${t}" ${t===tab?'aria-current="page"':''}>${t}</button>`).join('');
-if($('lib'))$('lib').onchange=e=>{lib=e.target.value;st=0;draw()};
+function draw(){$('m').innerHTML=`<h1>${tab==='Words'?'Vocabulary':tab==='Sounds'?'Sounds and scripts':tab==='Info'?'App details':tab}</h1>${note?`<p class="c" role="alert">${note}</p>`:''}`+view[tab]();
+$('n').innerHTML=Object.keys(view).sort((a,b)=>(a==='Info')-(b==='Info')).map(t=>`<button data-t="${t}" ${t===tab?'aria-current="page"':''}>${t}</button>`).join('');
+if($('lib'))$('lib').onchange=e=>{lib=e.target.value;st=level()-1;draw()};
+if($('lv'))$('lv').onchange=e=>{db.level=+e.target.value;db.seen={};st=db.level-1;save();draw()};
 if($('file'))$('file').onchange=async e=>{const f=e.target.files[0];if(f){$('b').value=await f.text();armed=''}};
 if($('q')){$('q').oninput=e=>{q=e.target.value;$('list').innerHTML=list()};$('fl').onchange=e=>{filter=e.target.value;$('list').innerHTML=list()}}}
 function say(text,l){if(!window.speechSynthesis){note='Audio isn’t available here.';draw();return}const u=new SpeechSynthesisUtterance(text.replaceAll('\u0301',''));u.lang=LANG[l][1];speechSynthesis.cancel();speechSynthesis.speak(u)}
@@ -71,6 +83,9 @@ if(a==='tl'){tl=k;show=false}
 if(a==='stage')st=st===+k?-1:+k;
 if(a==='pa'){add(PATH[lib][k][i][j]);save()}
 if(a==='all'){PATH[lib][k].words.forEach(add);save()}
+if(a==='read'){const r=allRules()[k];return say(r.x,r.l)}
+if(a==='np')return say(next(k).items[i][0],k);
+if(a==='learn'){const x=next(k);x.items.forEach(v=>db.words.push({l:k,w:v[0],g:v[1],f:v[2]||'',x:''}));db.seen={...db.seen,[k]:DAY()};save()}
 if(a==='say')return say(db.words[k].w,db.words[k].l);
 if(a==='hear')return say(SOUNDS[k][i][2],k);
 if(a==='word'){if(!val('w')||!val('g')){b.textContent='Fill in word and meaning';return}const n={...db.words[edit],l:val('l'),w:val('w'),g:val('g'),f:val('f'),x:val('x')};edit>=0?db.words[edit]=n:db.words.unshift(n);edit=-1;save()}
@@ -81,7 +96,7 @@ if(a==='know'||a==='miss'){const w=dueWords()[0];if(w){w.step=a==='know'?Math.mi
 if(a==='del'){if(armed!==k){armed=k;draw();return}const [list_,n]=k.split('.');db[list_].splice(+n,1);armed='';edit=-1;save()}
 if(a==='restore'){const text=val('b');let d;try{d=JSON.parse(text)}catch(x){}if(!valid(d)){b.textContent='That is not a RUGGENCH backup';return}if(armed!=='restore'){armed='restore';b.textContent='Tap again to replace everything';return}db=d;clean();locked=false;armed='';save()}
 draw()});
-async function start(){try{await loadPacks()}catch(e){$('m').innerHTML='<p>The language packs could not load. Connect to the internet and reopen the app.</p>';return}load();draw();navigator.storage?.persist?.()}
+async function start(){try{await loadPacks()}catch(e){$('m').innerHTML='<p>The language packs could not load. Connect to the internet and reopen the app.</p>';return}load();st=level()-1;draw();navigator.storage?.persist?.()}
 start();
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&LIB.length)loadPacks().then(()=>{if(tab==='Today')draw()}).catch(()=>{})});

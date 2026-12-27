@@ -1,0 +1,2159 @@
+{
+ "updated": "2026-12-27",
+ "de": [
+  {
+   "title": "First words",
+   "words": [
+    [
+     "hallo",
+     "hello"
+    ],
+    [
+     "danke",
+     "thank you"
+    ],
+    [
+     "bitte",
+     "please"
+    ],
+    [
+     "ja",
+     "yes"
+    ],
+    [
+     "nein",
+     "no"
+    ],
+    [
+     "tschüss",
+     "bye"
+    ],
+    [
+     "gut",
+     "good"
+    ],
+    [
+     "schlecht",
+     "bad"
+    ],
+    [
+     "groß",
+     "big"
+    ],
+    [
+     "klein",
+     "small"
+    ],
+    [
+     "neu",
+     "new"
+    ],
+    [
+     "alt",
+     "old"
+    ],
+    [
+     "heute",
+     "today"
+    ],
+    [
+     "morgen",
+     "tomorrow"
+    ],
+    [
+     "gestern",
+     "yesterday"
+    ],
+    [
+     "jetzt",
+     "now"
+    ],
+    [
+     "hier",
+     "here"
+    ],
+    [
+     "dort",
+     "there"
+    ],
+    [
+     "was",
+     "what"
+    ],
+    [
+     "wer",
+     "who"
+    ],
+    [
+     "wo",
+     "where"
+    ],
+    [
+     "eins",
+     "one"
+    ],
+    [
+     "zwei",
+     "two"
+    ],
+    [
+     "drei",
+     "three"
+    ],
+    [
+     "Entschuldigung",
+     "sorry"
+    ]
+   ],
+   "sentences": [
+    [
+     "Guten Morgen!",
+     "Good morning!"
+    ],
+    [
+     "Wie geht’s?",
+     "How are you?"
+    ],
+    [
+     "Ich heiße Ana.",
+     "My name is Ana."
+    ]
+   ]
+  },
+  {
+   "title": "People and home",
+   "words": [
+    [
+     "die Familie",
+     "family"
+    ],
+    [
+     "der Freund",
+     "friend",
+     "plural die Freunde"
+    ],
+    [
+     "die Mutter",
+     "mother"
+    ],
+    [
+     "der Vater",
+     "father"
+    ],
+    [
+     "das Haus",
+     "house",
+     "plural die Häuser"
+    ],
+    [
+     "die Wohnung",
+     "flat"
+    ],
+    [
+     "der Bruder",
+     "brother"
+    ],
+    [
+     "die Schwester",
+     "sister"
+    ],
+    [
+     "das Kind",
+     "child"
+    ],
+    [
+     "der Mann",
+     "man"
+    ],
+    [
+     "die Frau",
+     "woman"
+    ],
+    [
+     "das Zimmer",
+     "room"
+    ],
+    [
+     "der Tisch",
+     "table"
+    ],
+    [
+     "der Stuhl",
+     "chair"
+    ],
+    [
+     "das Bett",
+     "bed"
+    ],
+    [
+     "das Fenster",
+     "window"
+    ],
+    [
+     "die Tür",
+     "door"
+    ],
+    [
+     "die Küche",
+     "kitchen"
+    ],
+    [
+     "das Bad",
+     "bathroom"
+    ],
+    [
+     "der Schlüssel",
+     "key"
+    ],
+    [
+     "das Buch",
+     "book"
+    ],
+    [
+     "der Hund",
+     "dog"
+    ],
+    [
+     "die Katze",
+     "cat"
+    ],
+    [
+     "der Sohn",
+     "son"
+    ],
+    [
+     "die Tochter",
+     "daughter"
+    ]
+   ],
+   "sentences": [
+    [
+     "Das ist mein Freund.",
+     "This is my friend."
+    ],
+    [
+     "Ich wohne in Lissabon.",
+     "I live in Lisbon."
+    ],
+    [
+     "Die Wohnung ist klein.",
+     "The flat is small."
+    ]
+   ]
+  },
+  {
+   "title": "Food and daily life",
+   "words": [
+    [
+     "das Brot",
+     "bread"
+    ],
+    [
+     "das Wasser",
+     "water"
+    ],
+    [
+     "der Kaffee",
+     "coffee"
+    ],
+    [
+     "essen",
+     "to eat"
+    ],
+    [
+     "trinken",
+     "to drink"
+    ],
+    [
+     "arbeiten",
+     "to work"
+    ],
+    [
+     "der Apfel",
+     "apple"
+    ],
+    [
+     "die Milch",
+     "milk"
+    ],
+    [
+     "der Tee",
+     "tea"
+    ],
+    [
+     "das Fleisch",
+     "meat"
+    ],
+    [
+     "der Fisch",
+     "fish"
+    ],
+    [
+     "das Gemüse",
+     "vegetables"
+    ],
+    [
+     "das Obst",
+     "fruit"
+    ],
+    [
+     "das Frühstück",
+     "breakfast"
+    ],
+    [
+     "das Mittagessen",
+     "lunch"
+    ],
+    [
+     "das Abendessen",
+     "dinner"
+    ],
+    [
+     "kaufen",
+     "to buy"
+    ],
+    [
+     "kochen",
+     "to cook"
+    ],
+    [
+     "schlafen",
+     "to sleep"
+    ],
+    [
+     "das Geschäft",
+     "shop"
+    ],
+    [
+     "das Geld",
+     "money"
+    ],
+    [
+     "hungrig",
+     "hungry"
+    ],
+    [
+     "der Morgen",
+     "morning"
+    ],
+    [
+     "der Abend",
+     "evening"
+    ],
+    [
+     "die Woche",
+     "week"
+    ]
+   ],
+   "sentences": [
+    [
+     "Ich möchte einen Kaffee.",
+     "I would like a coffee."
+    ],
+    [
+     "Was kostet das?",
+     "How much is that?"
+    ],
+    [
+     "Ich arbeite heute.",
+     "I am working today."
+    ]
+   ]
+  },
+  {
+   "title": "Travel and town",
+   "words": [
+    [
+     "die Stadt",
+     "city"
+    ],
+    [
+     "die Straße",
+     "street"
+    ],
+    [
+     "der Bahnhof",
+     "station"
+    ],
+    [
+     "der Zug",
+     "train"
+    ],
+    [
+     "der Bus",
+     "bus"
+    ],
+    [
+     "der Flughafen",
+     "airport"
+    ],
+    [
+     "die Fahrkarte",
+     "ticket"
+    ],
+    [
+     "das Hotel",
+     "hotel"
+    ],
+    [
+     "die Karte",
+     "map"
+    ],
+    [
+     "die Bank",
+     "bank"
+    ],
+    [
+     "die Apotheke",
+     "pharmacy"
+    ],
+    [
+     "links",
+     "left"
+    ],
+    [
+     "rechts",
+     "right"
+    ],
+    [
+     "geradeaus",
+     "straight ahead"
+    ],
+    [
+     "nah",
+     "near"
+    ],
+    [
+     "weit",
+     "far"
+    ],
+    [
+     "gehen",
+     "to go"
+    ],
+    [
+     "reisen",
+     "to travel"
+    ],
+    [
+     "der Pass",
+     "passport"
+    ],
+    [
+     "der Koffer",
+     "suitcase"
+    ],
+    [
+     "das Museum",
+     "museum"
+    ],
+    [
+     "der Park",
+     "park"
+    ],
+    [
+     "das Restaurant",
+     "restaurant"
+    ],
+    [
+     "die Brücke",
+     "bridge"
+    ],
+    [
+     "der Platz",
+     "square"
+    ]
+   ],
+   "sentences": [
+    [
+     "Wo ist der Bahnhof?",
+     "Where is the station?"
+    ],
+    [
+     "Eine Fahrkarte, bitte.",
+     "One ticket, please."
+    ],
+    [
+     "Gehen Sie geradeaus.",
+     "Go straight ahead."
+    ]
+   ]
+  },
+  {
+   "title": "Work, study and health",
+   "words": [
+    [
+     "die Arbeit",
+     "work (job)"
+    ],
+    [
+     "das Büro",
+     "office"
+    ],
+    [
+     "der Kollege",
+     "colleague"
+    ],
+    [
+     "die Besprechung",
+     "meeting"
+    ],
+    [
+     "die Schule",
+     "school"
+    ],
+    [
+     "die Universität",
+     "university"
+    ],
+    [
+     "der Unterricht",
+     "lesson"
+    ],
+    [
+     "die Frage",
+     "question"
+    ],
+    [
+     "die Antwort",
+     "answer"
+    ],
+    [
+     "lernen",
+     "to learn"
+    ],
+    [
+     "lesen",
+     "to read"
+    ],
+    [
+     "schreiben",
+     "to write"
+    ],
+    [
+     "verstehen",
+     "to understand"
+    ],
+    [
+     "der Arzt",
+     "doctor"
+    ],
+    [
+     "das Krankenhaus",
+     "hospital"
+    ],
+    [
+     "die Gesundheit",
+     "health"
+    ],
+    [
+     "der Kopf",
+     "head"
+    ],
+    [
+     "der Magen",
+     "stomach"
+    ],
+    [
+     "krank",
+     "sick"
+    ],
+    [
+     "müde",
+     "tired"
+    ],
+    [
+     "das Medikament",
+     "medicine"
+    ],
+    [
+     "der Computer",
+     "computer"
+    ],
+    [
+     "das Handy",
+     "phone"
+    ],
+    [
+     "die E-Mail",
+     "email"
+    ],
+    [
+     "der Termin",
+     "appointment"
+    ]
+   ],
+   "sentences": [
+    [
+     "Ich habe eine Frage.",
+     "I have a question."
+    ],
+    [
+     "Ich verstehe das nicht.",
+     "I don’t understand that."
+    ],
+    [
+     "Ich brauche einen Arzt.",
+     "I need a doctor."
+    ]
+   ]
+  },
+  {
+   "title": "Ideas and opinions",
+   "words": [
+    [
+     "die Meinung",
+     "opinion"
+    ],
+    [
+     "die Idee",
+     "idea"
+    ],
+    [
+     "der Grund",
+     "reason"
+    ],
+    [
+     "das Beispiel",
+     "example"
+    ],
+    [
+     "die Erfahrung",
+     "experience"
+    ],
+    [
+     "die Umwelt",
+     "environment"
+    ],
+    [
+     "die Gesellschaft",
+     "society"
+    ],
+    [
+     "die Regierung",
+     "government"
+    ],
+    [
+     "die Freiheit",
+     "freedom"
+    ],
+    [
+     "die Zukunft",
+     "future"
+    ],
+    [
+     "die Vergangenheit",
+     "past"
+    ],
+    [
+     "die Entwicklung",
+     "development"
+    ],
+    [
+     "die Entscheidung",
+     "decision"
+    ],
+    [
+     "das Problem",
+     "problem"
+    ],
+    [
+     "die Lösung",
+     "solution"
+    ],
+    [
+     "denken",
+     "to think"
+    ],
+    [
+     "glauben",
+     "to believe"
+    ],
+    [
+     "entscheiden",
+     "to decide"
+    ],
+    [
+     "erklären",
+     "to explain"
+    ],
+    [
+     "vergleichen",
+     "to compare"
+    ],
+    [
+     "wichtig",
+     "important"
+    ],
+    [
+     "möglich",
+     "possible"
+    ],
+    [
+     "notwendig",
+     "necessary"
+    ],
+    [
+     "jedoch",
+     "however"
+    ],
+    [
+     "obwohl",
+     "although"
+    ]
+   ],
+   "sentences": [
+    [
+     "Meiner Meinung nach ist das wichtig.",
+     "In my opinion, that is important."
+    ],
+    [
+     "Ich glaube, dass es möglich ist.",
+     "I believe it is possible."
+    ],
+    [
+     "Obwohl es regnet, gehe ich spazieren.",
+     "Although it is raining, I go for a walk."
+    ]
+   ]
+  }
+ ],
+ "ru": [
+  {
+   "title": "First words",
+   "words": [
+    [
+     "приве́т",
+     "hi"
+    ],
+    [
+     "спаси́бо",
+     "thank you"
+    ],
+    [
+     "пожа́луйста",
+     "please"
+    ],
+    [
+     "да",
+     "yes"
+    ],
+    [
+     "нет",
+     "no"
+    ],
+    [
+     "пока́",
+     "bye"
+    ],
+    [
+     "хоро́ший",
+     "good"
+    ],
+    [
+     "плохо́й",
+     "bad"
+    ],
+    [
+     "большо́й",
+     "big"
+    ],
+    [
+     "ма́ленький",
+     "small"
+    ],
+    [
+     "но́вый",
+     "new"
+    ],
+    [
+     "ста́рый",
+     "old"
+    ],
+    [
+     "сего́дня",
+     "today"
+    ],
+    [
+     "за́втра",
+     "tomorrow"
+    ],
+    [
+     "вчера́",
+     "yesterday"
+    ],
+    [
+     "сейча́с",
+     "now"
+    ],
+    [
+     "здесь",
+     "here"
+    ],
+    [
+     "там",
+     "there"
+    ],
+    [
+     "что",
+     "what"
+    ],
+    [
+     "кто",
+     "who"
+    ],
+    [
+     "где",
+     "where"
+    ],
+    [
+     "оди́н",
+     "one"
+    ],
+    [
+     "два",
+     "two"
+    ],
+    [
+     "три",
+     "three"
+    ],
+    [
+     "извини́те",
+     "sorry"
+    ]
+   ],
+   "sentences": [
+    [
+     "До́брое у́тро!",
+     "Good morning!"
+    ],
+    [
+     "Как дела́?",
+     "How are you?"
+    ],
+    [
+     "Меня́ зову́т А́на.",
+     "My name is Ana."
+    ]
+   ]
+  },
+  {
+   "title": "People and home",
+   "words": [
+    [
+     "семья́",
+     "family"
+    ],
+    [
+     "друг",
+     "friend",
+     "plural друзья́"
+    ],
+    [
+     "ма́ма",
+     "mum"
+    ],
+    [
+     "па́па",
+     "dad"
+    ],
+    [
+     "дом",
+     "house",
+     "plural дома́"
+    ],
+    [
+     "кварти́ра",
+     "flat"
+    ],
+    [
+     "брат",
+     "brother"
+    ],
+    [
+     "сестра́",
+     "sister"
+    ],
+    [
+     "ребёнок",
+     "child"
+    ],
+    [
+     "мужчи́на",
+     "man"
+    ],
+    [
+     "же́нщина",
+     "woman"
+    ],
+    [
+     "ко́мната",
+     "room"
+    ],
+    [
+     "стол",
+     "table"
+    ],
+    [
+     "стул",
+     "chair"
+    ],
+    [
+     "крова́ть",
+     "bed"
+    ],
+    [
+     "окно́",
+     "window"
+    ],
+    [
+     "дверь",
+     "door"
+    ],
+    [
+     "ку́хня",
+     "kitchen"
+    ],
+    [
+     "ва́нная",
+     "bathroom"
+    ],
+    [
+     "ключ",
+     "key"
+    ],
+    [
+     "кни́га",
+     "book"
+    ],
+    [
+     "соба́ка",
+     "dog"
+    ],
+    [
+     "ко́шка",
+     "cat"
+    ],
+    [
+     "сын",
+     "son"
+    ],
+    [
+     "дочь",
+     "daughter"
+    ]
+   ],
+   "sentences": [
+    [
+     "Э́то мой друг.",
+     "This is my friend."
+    ],
+    [
+     "Я живу́ в Лиссабо́не.",
+     "I live in Lisbon."
+    ],
+    [
+     "Кварти́ра ма́ленькая.",
+     "The flat is small."
+    ]
+   ]
+  },
+  {
+   "title": "Food and daily life",
+   "words": [
+    [
+     "хлеб",
+     "bread"
+    ],
+    [
+     "вода́",
+     "water"
+    ],
+    [
+     "ко́фе",
+     "coffee",
+     "masculine"
+    ],
+    [
+     "есть",
+     "to eat"
+    ],
+    [
+     "пить",
+     "to drink"
+    ],
+    [
+     "рабо́тать",
+     "to work"
+    ],
+    [
+     "я́блоко",
+     "apple"
+    ],
+    [
+     "молоко́",
+     "milk"
+    ],
+    [
+     "чай",
+     "tea"
+    ],
+    [
+     "мя́со",
+     "meat"
+    ],
+    [
+     "ры́ба",
+     "fish"
+    ],
+    [
+     "о́вощи",
+     "vegetables"
+    ],
+    [
+     "фру́кты",
+     "fruit"
+    ],
+    [
+     "за́втрак",
+     "breakfast"
+    ],
+    [
+     "обе́д",
+     "lunch"
+    ],
+    [
+     "у́жин",
+     "dinner"
+    ],
+    [
+     "покупа́ть",
+     "to buy"
+    ],
+    [
+     "гото́вить",
+     "to cook"
+    ],
+    [
+     "спать",
+     "to sleep"
+    ],
+    [
+     "магази́н",
+     "shop"
+    ],
+    [
+     "де́ньги",
+     "money"
+    ],
+    [
+     "голо́дный",
+     "hungry"
+    ],
+    [
+     "у́тро",
+     "morning"
+    ],
+    [
+     "ве́чер",
+     "evening"
+    ],
+    [
+     "неде́ля",
+     "week"
+    ]
+   ],
+   "sentences": [
+    [
+     "Мо́жно ко́фе?",
+     "May I have a coffee?"
+    ],
+    [
+     "Ско́лько э́то сто́ит?",
+     "How much is that?"
+    ],
+    [
+     "Сего́дня я рабо́таю.",
+     "I am working today."
+    ]
+   ]
+  },
+  {
+   "title": "Travel and town",
+   "words": [
+    [
+     "го́род",
+     "city"
+    ],
+    [
+     "у́лица",
+     "street"
+    ],
+    [
+     "вокза́л",
+     "station"
+    ],
+    [
+     "по́езд",
+     "train"
+    ],
+    [
+     "авто́бус",
+     "bus"
+    ],
+    [
+     "аэропо́рт",
+     "airport"
+    ],
+    [
+     "биле́т",
+     "ticket"
+    ],
+    [
+     "гости́ница",
+     "hotel"
+    ],
+    [
+     "ка́рта",
+     "map"
+    ],
+    [
+     "банк",
+     "bank"
+    ],
+    [
+     "апте́ка",
+     "pharmacy"
+    ],
+    [
+     "нале́во",
+     "left"
+    ],
+    [
+     "напра́во",
+     "right"
+    ],
+    [
+     "пря́мо",
+     "straight ahead"
+    ],
+    [
+     "бли́зко",
+     "near"
+    ],
+    [
+     "далеко́",
+     "far"
+    ],
+    [
+     "идти́",
+     "to go"
+    ],
+    [
+     "путеше́ствовать",
+     "to travel"
+    ],
+    [
+     "па́спорт",
+     "passport"
+    ],
+    [
+     "чемода́н",
+     "suitcase"
+    ],
+    [
+     "музе́й",
+     "museum"
+    ],
+    [
+     "парк",
+     "park"
+    ],
+    [
+     "рестора́н",
+     "restaurant"
+    ],
+    [
+     "мост",
+     "bridge"
+    ],
+    [
+     "пло́щадь",
+     "square"
+    ]
+   ],
+   "sentences": [
+    [
+     "Где вокза́л?",
+     "Where is the station?"
+    ],
+    [
+     "Оди́н биле́т, пожа́луйста.",
+     "One ticket, please."
+    ],
+    [
+     "Иди́те пря́мо.",
+     "Go straight ahead."
+    ]
+   ]
+  },
+  {
+   "title": "Work, study and health",
+   "words": [
+    [
+     "рабо́та",
+     "work (job)"
+    ],
+    [
+     "о́фис",
+     "office"
+    ],
+    [
+     "колле́га",
+     "colleague"
+    ],
+    [
+     "собра́ние",
+     "meeting"
+    ],
+    [
+     "шко́ла",
+     "school"
+    ],
+    [
+     "университе́т",
+     "university"
+    ],
+    [
+     "уро́к",
+     "lesson"
+    ],
+    [
+     "вопро́с",
+     "question"
+    ],
+    [
+     "отве́т",
+     "answer"
+    ],
+    [
+     "учи́ть",
+     "to learn"
+    ],
+    [
+     "чита́ть",
+     "to read"
+    ],
+    [
+     "писа́ть",
+     "to write"
+    ],
+    [
+     "понима́ть",
+     "to understand"
+    ],
+    [
+     "врач",
+     "doctor"
+    ],
+    [
+     "больни́ца",
+     "hospital"
+    ],
+    [
+     "здоро́вье",
+     "health"
+    ],
+    [
+     "голова́",
+     "head"
+    ],
+    [
+     "желу́док",
+     "stomach"
+    ],
+    [
+     "больно́й",
+     "sick"
+    ],
+    [
+     "уста́лый",
+     "tired"
+    ],
+    [
+     "лека́рство",
+     "medicine"
+    ],
+    [
+     "компью́тер",
+     "computer"
+    ],
+    [
+     "телефо́н",
+     "phone"
+    ],
+    [
+     "электро́нная по́чта",
+     "email"
+    ],
+    [
+     "встре́ча",
+     "appointment"
+    ]
+   ],
+   "sentences": [
+    [
+     "У меня́ есть вопро́с.",
+     "I have a question."
+    ],
+    [
+     "Я не понима́ю.",
+     "I don’t understand."
+    ],
+    [
+     "Мне ну́жен врач.",
+     "I need a doctor."
+    ]
+   ]
+  },
+  {
+   "title": "Ideas and opinions",
+   "words": [
+    [
+     "мне́ние",
+     "opinion"
+    ],
+    [
+     "иде́я",
+     "idea"
+    ],
+    [
+     "причи́на",
+     "reason"
+    ],
+    [
+     "приме́р",
+     "example"
+    ],
+    [
+     "о́пыт",
+     "experience"
+    ],
+    [
+     "окружа́ющая среда́",
+     "environment"
+    ],
+    [
+     "о́бщество",
+     "society"
+    ],
+    [
+     "прави́тельство",
+     "government"
+    ],
+    [
+     "свобо́да",
+     "freedom"
+    ],
+    [
+     "бу́дущее",
+     "future"
+    ],
+    [
+     "про́шлое",
+     "past"
+    ],
+    [
+     "разви́тие",
+     "development"
+    ],
+    [
+     "реше́ние",
+     "decision"
+    ],
+    [
+     "пробле́ма",
+     "problem"
+    ],
+    [
+     "вы́ход",
+     "solution"
+    ],
+    [
+     "ду́мать",
+     "to think"
+    ],
+    [
+     "ве́рить",
+     "to believe"
+    ],
+    [
+     "реша́ть",
+     "to decide"
+    ],
+    [
+     "объясня́ть",
+     "to explain"
+    ],
+    [
+     "сра́внивать",
+     "to compare"
+    ],
+    [
+     "ва́жный",
+     "important"
+    ],
+    [
+     "возмо́жный",
+     "possible"
+    ],
+    [
+     "необходи́мый",
+     "necessary"
+    ],
+    [
+     "одна́ко",
+     "however"
+    ],
+    [
+     "хотя́",
+     "although"
+    ]
+   ],
+   "sentences": [
+    [
+     "По-мо́ему, э́то ва́жно.",
+     "In my opinion, that is important."
+    ],
+    [
+     "Я ду́маю, что э́то возмо́жно.",
+     "I think it is possible."
+    ],
+    [
+     "Хотя́ идёт дождь, я гуля́ю.",
+     "Although it is raining, I go for a walk."
+    ]
+   ]
+  }
+ ],
+ "fr": [
+  {
+   "title": "First words",
+   "words": [
+    [
+     "bonjour",
+     "hello"
+    ],
+    [
+     "merci",
+     "thank you"
+    ],
+    [
+     "s’il vous plaît",
+     "please"
+    ],
+    [
+     "oui",
+     "yes"
+    ],
+    [
+     "non",
+     "no"
+    ],
+    [
+     "au revoir",
+     "goodbye"
+    ],
+    [
+     "bon",
+     "good"
+    ],
+    [
+     "mauvais",
+     "bad"
+    ],
+    [
+     "grand",
+     "big"
+    ],
+    [
+     "petit",
+     "small"
+    ],
+    [
+     "nouveau",
+     "new"
+    ],
+    [
+     "vieux",
+     "old"
+    ],
+    [
+     "aujourd’hui",
+     "today"
+    ],
+    [
+     "demain",
+     "tomorrow"
+    ],
+    [
+     "hier",
+     "yesterday"
+    ],
+    [
+     "maintenant",
+     "now"
+    ],
+    [
+     "ici",
+     "here"
+    ],
+    [
+     "là-bas",
+     "there"
+    ],
+    [
+     "quoi",
+     "what"
+    ],
+    [
+     "qui",
+     "who"
+    ],
+    [
+     "où",
+     "where"
+    ],
+    [
+     "un",
+     "one"
+    ],
+    [
+     "deux",
+     "two"
+    ],
+    [
+     "trois",
+     "three"
+    ],
+    [
+     "pardon",
+     "sorry"
+    ]
+   ],
+   "sentences": [
+    [
+     "Bonsoir !",
+     "Good evening!"
+    ],
+    [
+     "Comment ça va ?",
+     "How are you?"
+    ],
+    [
+     "Je m’appelle Ana.",
+     "My name is Ana."
+    ]
+   ]
+  },
+  {
+   "title": "People and home",
+   "words": [
+    [
+     "la famille",
+     "family"
+    ],
+    [
+     "un ami",
+     "friend",
+     "feminine une amie"
+    ],
+    [
+     "la mère",
+     "mother"
+    ],
+    [
+     "le père",
+     "father"
+    ],
+    [
+     "la maison",
+     "house"
+    ],
+    [
+     "l’appartement",
+     "flat",
+     "masculine"
+    ],
+    [
+     "le frère",
+     "brother"
+    ],
+    [
+     "la sœur",
+     "sister"
+    ],
+    [
+     "l’enfant",
+     "child"
+    ],
+    [
+     "l’homme",
+     "man"
+    ],
+    [
+     "la femme",
+     "woman"
+    ],
+    [
+     "la chambre",
+     "room"
+    ],
+    [
+     "la table",
+     "table"
+    ],
+    [
+     "la chaise",
+     "chair"
+    ],
+    [
+     "le lit",
+     "bed"
+    ],
+    [
+     "la fenêtre",
+     "window"
+    ],
+    [
+     "la porte",
+     "door"
+    ],
+    [
+     "la cuisine",
+     "kitchen"
+    ],
+    [
+     "la salle de bains",
+     "bathroom"
+    ],
+    [
+     "la clé",
+     "key"
+    ],
+    [
+     "le livre",
+     "book"
+    ],
+    [
+     "le chien",
+     "dog"
+    ],
+    [
+     "le chat",
+     "cat"
+    ],
+    [
+     "le fils",
+     "son"
+    ],
+    [
+     "la fille",
+     "daughter"
+    ]
+   ],
+   "sentences": [
+    [
+     "C’est mon ami.",
+     "This is my friend."
+    ],
+    [
+     "J’habite à Lisbonne.",
+     "I live in Lisbon."
+    ],
+    [
+     "L’appartement est petit.",
+     "The flat is small."
+    ]
+   ]
+  },
+  {
+   "title": "Food and daily life",
+   "words": [
+    [
+     "le pain",
+     "bread"
+    ],
+    [
+     "l’eau",
+     "water",
+     "feminine"
+    ],
+    [
+     "le café",
+     "coffee"
+    ],
+    [
+     "manger",
+     "to eat"
+    ],
+    [
+     "boire",
+     "to drink"
+    ],
+    [
+     "travailler",
+     "to work"
+    ],
+    [
+     "la pomme",
+     "apple"
+    ],
+    [
+     "le lait",
+     "milk"
+    ],
+    [
+     "le thé",
+     "tea"
+    ],
+    [
+     "la viande",
+     "meat"
+    ],
+    [
+     "le poisson",
+     "fish"
+    ],
+    [
+     "les légumes",
+     "vegetables"
+    ],
+    [
+     "les fruits",
+     "fruit"
+    ],
+    [
+     "le petit-déjeuner",
+     "breakfast"
+    ],
+    [
+     "le déjeuner",
+     "lunch"
+    ],
+    [
+     "le dîner",
+     "dinner"
+    ],
+    [
+     "acheter",
+     "to buy"
+    ],
+    [
+     "cuisiner",
+     "to cook"
+    ],
+    [
+     "dormir",
+     "to sleep"
+    ],
+    [
+     "le magasin",
+     "shop"
+    ],
+    [
+     "l’argent",
+     "money"
+    ],
+    [
+     "affamé",
+     "hungry"
+    ],
+    [
+     "le matin",
+     "morning"
+    ],
+    [
+     "le soir",
+     "evening"
+    ],
+    [
+     "la semaine",
+     "week"
+    ]
+   ],
+   "sentences": [
+    [
+     "Je voudrais un café.",
+     "I would like a coffee."
+    ],
+    [
+     "Ça coûte combien ?",
+     "How much is that?"
+    ],
+    [
+     "Je travaille aujourd’hui.",
+     "I am working today."
+    ]
+   ]
+  },
+  {
+   "title": "Travel and town",
+   "words": [
+    [
+     "la ville",
+     "city"
+    ],
+    [
+     "la rue",
+     "street"
+    ],
+    [
+     "la gare",
+     "station"
+    ],
+    [
+     "le train",
+     "train"
+    ],
+    [
+     "le bus",
+     "bus"
+    ],
+    [
+     "l’aéroport",
+     "airport"
+    ],
+    [
+     "le billet",
+     "ticket"
+    ],
+    [
+     "l’hôtel",
+     "hotel"
+    ],
+    [
+     "la carte",
+     "map"
+    ],
+    [
+     "la banque",
+     "bank"
+    ],
+    [
+     "la pharmacie",
+     "pharmacy"
+    ],
+    [
+     "à gauche",
+     "left"
+    ],
+    [
+     "à droite",
+     "right"
+    ],
+    [
+     "tout droit",
+     "straight ahead"
+    ],
+    [
+     "près",
+     "near"
+    ],
+    [
+     "loin",
+     "far"
+    ],
+    [
+     "aller",
+     "to go"
+    ],
+    [
+     "voyager",
+     "to travel"
+    ],
+    [
+     "le passeport",
+     "passport"
+    ],
+    [
+     "la valise",
+     "suitcase"
+    ],
+    [
+     "le musée",
+     "museum"
+    ],
+    [
+     "le parc",
+     "park"
+    ],
+    [
+     "le restaurant",
+     "restaurant"
+    ],
+    [
+     "le pont",
+     "bridge"
+    ],
+    [
+     "la place",
+     "square"
+    ]
+   ],
+   "sentences": [
+    [
+     "Où est la gare ?",
+     "Where is the station?"
+    ],
+    [
+     "Un billet, s’il vous plaît.",
+     "One ticket, please."
+    ],
+    [
+     "Allez tout droit.",
+     "Go straight ahead."
+    ]
+   ]
+  },
+  {
+   "title": "Work, study and health",
+   "words": [
+    [
+     "le travail",
+     "work (job)"
+    ],
+    [
+     "le bureau",
+     "office"
+    ],
+    [
+     "le collègue",
+     "colleague"
+    ],
+    [
+     "la réunion",
+     "meeting"
+    ],
+    [
+     "l’école",
+     "school"
+    ],
+    [
+     "l’université",
+     "university"
+    ],
+    [
+     "le cours",
+     "lesson"
+    ],
+    [
+     "la question",
+     "question"
+    ],
+    [
+     "la réponse",
+     "answer"
+    ],
+    [
+     "apprendre",
+     "to learn"
+    ],
+    [
+     "lire",
+     "to read"
+    ],
+    [
+     "écrire",
+     "to write"
+    ],
+    [
+     "comprendre",
+     "to understand"
+    ],
+    [
+     "le médecin",
+     "doctor"
+    ],
+    [
+     "l’hôpital",
+     "hospital"
+    ],
+    [
+     "la santé",
+     "health"
+    ],
+    [
+     "la tête",
+     "head"
+    ],
+    [
+     "l’estomac",
+     "stomach"
+    ],
+    [
+     "malade",
+     "sick"
+    ],
+    [
+     "fatigué",
+     "tired"
+    ],
+    [
+     "le médicament",
+     "medicine"
+    ],
+    [
+     "l’ordinateur",
+     "computer"
+    ],
+    [
+     "le téléphone",
+     "phone"
+    ],
+    [
+     "le courriel",
+     "email"
+    ],
+    [
+     "le rendez-vous",
+     "appointment"
+    ]
+   ],
+   "sentences": [
+    [
+     "J’ai une question.",
+     "I have a question."
+    ],
+    [
+     "Je ne comprends pas.",
+     "I don’t understand."
+    ],
+    [
+     "J’ai besoin d’un médecin.",
+     "I need a doctor."
+    ]
+   ]
+  },
+  {
+   "title": "Ideas and opinions",
+   "words": [
+    [
+     "l’avis",
+     "opinion"
+    ],
+    [
+     "l’idée",
+     "idea"
+    ],
+    [
+     "la raison",
+     "reason"
+    ],
+    [
+     "l’exemple",
+     "example"
+    ],
+    [
+     "l’expérience",
+     "experience"
+    ],
+    [
+     "l’environnement",
+     "environment"
+    ],
+    [
+     "la société",
+     "society"
+    ],
+    [
+     "le gouvernement",
+     "government"
+    ],
+    [
+     "la liberté",
+     "freedom"
+    ],
+    [
+     "l’avenir",
+     "future"
+    ],
+    [
+     "le passé",
+     "past"
+    ],
+    [
+     "le développement",
+     "development"
+    ],
+    [
+     "la décision",
+     "decision"
+    ],
+    [
+     "le problème",
+     "problem"
+    ],
+    [
+     "la solution",
+     "solution"
+    ],
+    [
+     "penser",
+     "to think"
+    ],
+    [
+     "croire",
+     "to believe"
+    ],
+    [
+     "décider",
+     "to decide"
+    ],
+    [
+     "expliquer",
+     "to explain"
+    ],
+    [
+     "comparer",
+     "to compare"
+    ],
+    [
+     "important",
+     "important"
+    ],
+    [
+     "possible",
+     "possible"
+    ],
+    [
+     "nécessaire",
+     "necessary"
+    ],
+    [
+     "cependant",
+     "however"
+    ],
+    [
+     "bien que",
+     "although"
+    ]
+   ],
+   "sentences": [
+    [
+     "À mon avis, c’est important.",
+     "In my opinion, it is important."
+    ],
+    [
+     "Je crois que c’est possible.",
+     "I believe it is possible."
+    ],
+    [
+     "Bien qu’il pleuve, je me promène.",
+     "Although it is raining, I go for a walk."
+    ]
+   ]
+  }
+ ]
+}

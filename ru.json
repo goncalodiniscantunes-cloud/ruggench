@@ -75,173 +75,54 @@
  ],
  "rules": [
   {
-   "t": "No “is” in the present tense",
-   "x": "Это книга.",
-   "e": "This is a book."
-  },
-  {
-   "t": "There are no articles",
-   "x": "Дом большой.",
+   "t": "Russian has no articles",
+   "x": "Дом большо́й.",
    "e": "The house is big."
   },
   {
-   "t": "Endings often show gender: consonant masculine, а/я feminine, о/е neuter",
-   "x": "стол, книга, окно",
-   "e": "table, book, window"
+   "t": "There is usually no “is” in the present",
+   "x": "Э́то кни́га.",
+   "e": "This is a book."
   },
   {
-   "t": "Feminine а becomes у in the accusative",
-   "x": "Я читаю книгу.",
-   "e": "I am reading a book."
+   "t": "Endings often show gender",
+   "x": "стол, кни́га, окно́",
+   "e": "masculine, feminine, neuter"
   },
   {
-   "t": "“Have” is often said as “at me there is”",
-   "x": "У меня есть брат.",
-   "e": "I have a brother."
+   "t": "Unstressed “о” sounds close to “a”",
+   "x": "молоко́",
+   "e": "milk"
   },
   {
-   "t": "Put “не” before the word you negate",
-   "x": "Я не знаю.",
+   "t": "Verb endings change with the person",
+   "x": "я чита́ю, ты чита́ешь",
+   "e": "I read, you read"
+  },
+  {
+   "t": "Put “не” before what you negate",
+   "x": "Я не зна́ю.",
    "e": "I don’t know."
   },
   {
+   "t": "Questions can keep the same order; your voice changes",
+   "x": "Э́то твой дом?",
+   "e": "Is this your house?"
+  },
+  {
+   "t": "“Have” is often “at me there is”",
+   "x": "У меня́ есть брат.",
+   "e": "I have a brother."
+  },
+  {
+   "t": "Feminine -а becomes -у for the direct object",
+   "x": "Я чита́ю кни́гу.",
+   "e": "I am reading a book."
+  },
+  {
    "t": "The past tense agrees with gender",
-   "x": "Он читал. Она читала.",
+   "x": "Он чита́л. Она́ чита́ла.",
    "e": "He read. She read."
-  }
- ],
- "path": [
-  {
-   "title": "Greetings",
-   "words": [
-    [
-     "приве́т",
-     "hi"
-    ],
-    [
-     "спаси́бо",
-     "thank you"
-    ],
-    [
-     "пожа́луйста",
-     "please"
-    ],
-    [
-     "да",
-     "yes"
-    ],
-    [
-     "нет",
-     "no"
-    ],
-    [
-     "пока́",
-     "bye"
-    ]
-   ],
-   "sentences": [
-    [
-     "До́брое у́тро!",
-     "Good morning!"
-    ],
-    [
-     "Как дела́?",
-     "How are you?"
-    ],
-    [
-     "Меня́ зову́т А́на.",
-     "My name is Ana."
-    ]
-   ]
-  },
-  {
-   "title": "People and home",
-   "words": [
-    [
-     "семья́",
-     "family"
-    ],
-    [
-     "друг",
-     "friend",
-     "plural друзья́"
-    ],
-    [
-     "ма́ма",
-     "mum"
-    ],
-    [
-     "па́па",
-     "dad"
-    ],
-    [
-     "дом",
-     "house",
-     "plural дома́"
-    ],
-    [
-     "кварти́ра",
-     "flat"
-    ]
-   ],
-   "sentences": [
-    [
-     "Э́то мой друг.",
-     "This is my friend."
-    ],
-    [
-     "Я живу́ в Лиссабо́не.",
-     "I live in Lisbon."
-    ],
-    [
-     "Кварти́ра ма́ленькая.",
-     "The flat is small."
-    ]
-   ]
-  },
-  {
-   "title": "Food and daily life",
-   "words": [
-    [
-     "хлеб",
-     "bread"
-    ],
-    [
-     "вода́",
-     "water"
-    ],
-    [
-     "ко́фе",
-     "coffee",
-     "masculine"
-    ],
-    [
-     "есть",
-     "to eat"
-    ],
-    [
-     "пить",
-     "to drink"
-    ],
-    [
-     "рабо́тать",
-     "to work"
-    ]
-   ],
-   "sentences": [
-    [
-     "Мо́жно ко́фе?",
-     "May I have a coffee?"
-    ],
-    [
-     "Ско́лько э́то сто́ит?",
-     "How much is that?"
-    ],
-    [
-     "Сего́дня я рабо́таю.",
-     "I am working today."
-    ]
-   ]
   }
  ]
 }

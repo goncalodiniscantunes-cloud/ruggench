@@ -60,12 +60,37 @@
    "e": "the book, the table"
   },
   {
+   "t": "Before a vowel, “le” and “la” become “l’”",
+   "x": "l’école",
+   "e": "the school"
+  },
+  {
+   "t": "Plural nouns take “les”",
+   "x": "les livres",
+   "e": "the books"
+  },
+  {
+   "t": "Verb endings change with the person",
+   "x": "je parle, nous parlons",
+   "e": "I speak, we speak"
+  },
+  {
+   "t": "Final consonants are often silent",
+   "x": "petit, grand",
+   "e": "small, big"
+  },
+  {
    "t": "Negation wraps around the verb",
    "x": "Je ne sais pas.",
    "e": "I don’t know."
   },
   {
-   "t": "Most adjectives come after the noun",
+   "t": "Ask a question with “est-ce que”",
+   "x": "Est-ce que tu viens ?",
+   "e": "Are you coming?"
+  },
+  {
+   "t": "Most adjectives follow the noun",
    "x": "une voiture rouge",
    "e": "a red car"
   },
@@ -75,153 +100,9 @@
    "e": "She is small."
   },
   {
-   "t": "Start a question with “est-ce que”",
-   "x": "Est-ce que tu viens ?",
-   "e": "Are you coming?"
-  },
-  {
    "t": "After a negative, “un” and “une” usually become “de”",
    "x": "Je n’ai pas de voiture.",
    "e": "I don’t have a car."
-  },
-  {
-   "t": "“Il y a” means there is or there are",
-   "x": "Il y a un problème.",
-   "e": "There is a problem."
-  }
- ],
- "path": [
-  {
-   "title": "Greetings",
-   "words": [
-    [
-     "bonjour",
-     "hello"
-    ],
-    [
-     "merci",
-     "thank you"
-    ],
-    [
-     "s’il vous plaît",
-     "please"
-    ],
-    [
-     "oui",
-     "yes"
-    ],
-    [
-     "non",
-     "no"
-    ],
-    [
-     "au revoir",
-     "goodbye"
-    ]
-   ],
-   "sentences": [
-    [
-     "Bonsoir !",
-     "Good evening!"
-    ],
-    [
-     "Comment ça va ?",
-     "How are you?"
-    ],
-    [
-     "Je m’appelle Ana.",
-     "My name is Ana."
-    ]
-   ]
-  },
-  {
-   "title": "People and home",
-   "words": [
-    [
-     "la famille",
-     "family"
-    ],
-    [
-     "un ami",
-     "friend",
-     "feminine une amie"
-    ],
-    [
-     "la mère",
-     "mother"
-    ],
-    [
-     "le père",
-     "father"
-    ],
-    [
-     "la maison",
-     "house"
-    ],
-    [
-     "l’appartement",
-     "flat",
-     "masculine"
-    ]
-   ],
-   "sentences": [
-    [
-     "C’est mon ami.",
-     "This is my friend."
-    ],
-    [
-     "J’habite à Lisbonne.",
-     "I live in Lisbon."
-    ],
-    [
-     "L’appartement est petit.",
-     "The flat is small."
-    ]
-   ]
-  },
-  {
-   "title": "Food and daily life",
-   "words": [
-    [
-     "le pain",
-     "bread"
-    ],
-    [
-     "l’eau",
-     "water",
-     "feminine"
-    ],
-    [
-     "le café",
-     "coffee"
-    ],
-    [
-     "manger",
-     "to eat"
-    ],
-    [
-     "boire",
-     "to drink"
-    ],
-    [
-     "travailler",
-     "to work"
-    ]
-   ],
-   "sentences": [
-    [
-     "Je voudrais un café.",
-     "I would like a coffee."
-    ],
-    [
-     "Ça coûte combien ?",
-     "How much is that?"
-    ],
-    [
-     "Je travaille aujourd’hui.",
-     "I am working today."
-    ]
-   ]
   }
  ]
 }

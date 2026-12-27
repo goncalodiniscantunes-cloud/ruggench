@@ -1,4 +1,4 @@
-const C='ruggench',F=['./','index.html','de.json','ru.json','fr.json','manifest.webmanifest','icon-192.png','icon-512.png'];
+const C='ruggench',F=['./','index.html','de.json','ru.json','fr.json','lessons.json','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
 // newest copy when online, saved copy when offline
