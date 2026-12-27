@@ -104,5 +104,138 @@
    "x": "Ich stehe um sieben auf.",
    "e": "I get up at seven."
   }
+ ],
+ "path": [
+  {
+   "title": "Greetings",
+   "words": [
+    [
+     "hallo",
+     "hello"
+    ],
+    [
+     "danke",
+     "thank you"
+    ],
+    [
+     "bitte",
+     "please"
+    ],
+    [
+     "ja",
+     "yes"
+    ],
+    [
+     "nein",
+     "no"
+    ],
+    [
+     "tschüss",
+     "bye"
+    ]
+   ],
+   "sentences": [
+    [
+     "Guten Morgen!",
+     "Good morning!"
+    ],
+    [
+     "Wie geht’s?",
+     "How are you?"
+    ],
+    [
+     "Ich heiße Ana.",
+     "My name is Ana."
+    ]
+   ]
+  },
+  {
+   "title": "People and home",
+   "words": [
+    [
+     "die Familie",
+     "family"
+    ],
+    [
+     "der Freund",
+     "friend",
+     "plural die Freunde"
+    ],
+    [
+     "die Mutter",
+     "mother"
+    ],
+    [
+     "der Vater",
+     "father"
+    ],
+    [
+     "das Haus",
+     "house",
+     "plural die Häuser"
+    ],
+    [
+     "die Wohnung",
+     "flat"
+    ]
+   ],
+   "sentences": [
+    [
+     "Das ist mein Freund.",
+     "This is my friend."
+    ],
+    [
+     "Ich wohne in Lissabon.",
+     "I live in Lisbon."
+    ],
+    [
+     "Die Wohnung ist klein.",
+     "The flat is small."
+    ]
+   ]
+  },
+  {
+   "title": "Food and daily life",
+   "words": [
+    [
+     "das Brot",
+     "bread"
+    ],
+    [
+     "das Wasser",
+     "water"
+    ],
+    [
+     "der Kaffee",
+     "coffee"
+    ],
+    [
+     "essen",
+     "to eat"
+    ],
+    [
+     "trinken",
+     "to drink"
+    ],
+    [
+     "arbeiten",
+     "to work"
+    ]
+   ],
+   "sentences": [
+    [
+     "Ich möchte einen Kaffee.",
+     "I would like a coffee."
+    ],
+    [
+     "Was kostet das?",
+     "How much is that?"
+    ],
+    [
+     "Ich arbeite heute.",
+     "I am working today."
+    ]
+   ]
+  }
  ]
 }

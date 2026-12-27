@@ -109,5 +109,139 @@
    "x": "Он читал. Она читала.",
    "e": "He read. She read."
   }
+ ],
+ "path": [
+  {
+   "title": "Greetings",
+   "words": [
+    [
+     "приве́т",
+     "hi"
+    ],
+    [
+     "спаси́бо",
+     "thank you"
+    ],
+    [
+     "пожа́луйста",
+     "please"
+    ],
+    [
+     "да",
+     "yes"
+    ],
+    [
+     "нет",
+     "no"
+    ],
+    [
+     "пока́",
+     "bye"
+    ]
+   ],
+   "sentences": [
+    [
+     "До́брое у́тро!",
+     "Good morning!"
+    ],
+    [
+     "Как дела́?",
+     "How are you?"
+    ],
+    [
+     "Меня́ зову́т А́на.",
+     "My name is Ana."
+    ]
+   ]
+  },
+  {
+   "title": "People and home",
+   "words": [
+    [
+     "семья́",
+     "family"
+    ],
+    [
+     "друг",
+     "friend",
+     "plural друзья́"
+    ],
+    [
+     "ма́ма",
+     "mum"
+    ],
+    [
+     "па́па",
+     "dad"
+    ],
+    [
+     "дом",
+     "house",
+     "plural дома́"
+    ],
+    [
+     "кварти́ра",
+     "flat"
+    ]
+   ],
+   "sentences": [
+    [
+     "Э́то мой друг.",
+     "This is my friend."
+    ],
+    [
+     "Я живу́ в Лиссабо́не.",
+     "I live in Lisbon."
+    ],
+    [
+     "Кварти́ра ма́ленькая.",
+     "The flat is small."
+    ]
+   ]
+  },
+  {
+   "title": "Food and daily life",
+   "words": [
+    [
+     "хлеб",
+     "bread"
+    ],
+    [
+     "вода́",
+     "water"
+    ],
+    [
+     "ко́фе",
+     "coffee",
+     "masculine"
+    ],
+    [
+     "есть",
+     "to eat"
+    ],
+    [
+     "пить",
+     "to drink"
+    ],
+    [
+     "рабо́тать",
+     "to work"
+    ]
+   ],
+   "sentences": [
+    [
+     "Мо́жно ко́фе?",
+     "May I have a coffee?"
+    ],
+    [
+     "Ско́лько э́то сто́ит?",
+     "How much is that?"
+    ],
+    [
+     "Сего́дня я рабо́таю.",
+     "I am working today."
+    ]
+   ]
+  }
  ]
 }
